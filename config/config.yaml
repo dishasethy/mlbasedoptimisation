@@ -1,0 +1,35 @@
+camera:
+  index: 0
+  width: 640
+  height: 480
+  fps: 30
+
+features:
+  ear_threshold: 0.22        # Eye Aspect Ratio threshold for drowsiness
+  mar_threshold: 0.60        # Mouth Aspect Ratio threshold for yawning
+  blink_window_seconds: 60   # Period over which blink stats are computed
+  perclos_window_seconds: 60 # Period to calculate percentage of eye closure
+
+head_pose:
+  yaw_threshold: 30.0        # Degrees head turned left/right to flag distraction
+  pitch_threshold: 20.0      # Degrees head looking up/down to flag distraction
+  roll_threshold: 20.0       # Degrees head tilted left/right
+
+temporal:
+  smoothing_window: 10       # Rolling window size for prediction smoothing
+  drowsy_duration: 2.0       # Seconds of sustained drowsiness to trigger alarm
+  distracted_duration: 2.5   # Seconds of sustained distraction to trigger warning
+
+alerts:
+  cooldown_seconds: 60       # Alarm cooldown period to avoid duplicate notifications
+  twilio_enabled: false      # Set true if Twilio environment variables are configured
+  email_enabled: false       # Set true if SMTP environment variables are configured
+  emergency_phone_number: "+1234567890"
+  alert_email: "emergency@example.com"
+
+database:
+  db_path: "data/driver_monitoring.db"
+
+privacy:
+  save_evidence_frames: false
+  evidence_dir: "data/evidence"

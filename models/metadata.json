@@ -1,0 +1,43 @@
+{
+  "model_name": "SVM",
+  "version": "1.0.0",
+  "features": [
+    "left_ear",
+    "right_ear",
+    "avg_ear",
+    "mar",
+    "yaw",
+    "pitch",
+    "roll"
+  ],
+  "classes": [
+    "ALERT",
+    "DROWSY",
+    "DISTRACTED"
+  ],
+  "metrics": {
+    "LogisticRegression": {
+      "accuracy": 0.861,
+      "precision": 0.8624203902970592,
+      "recall": 0.861,
+      "f1_score": 0.8605926269596756,
+      "drowsy_recall": 1.0
+    },
+    "RandomForest": {
+      "accuracy": 0.997,
+      "precision": 0.996999991008973,
+      "recall": 0.997,
+      "f1_score": 0.9969985007496253,
+      "drowsy_recall": 1.0
+    },
+    "SVM": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "drowsy_recall": 1.0
+    }
+  },
+  "training_samples": 3998,
+  "feature_importances": {}
+}
